@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Healthy Food</title>
+
+    <!-- CSS Styling -->
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f0fdf4;
+        }
+
+        header{
+            background-color: #16a34a;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .content{
+            width: 80%;
+            margin: auto;
+            padding: 20px;
+        }
+
+        h2{
+            color: #15803d;
+        }
+
+        p{
+            font-size: 17px;
+            line-height: 1.6;
+        }
+
+        img{
+            width: 350px;
+            border-radius: 10px;
+            margin-top: 10px;
+        }
+
+        a{
+            color: #2563eb;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        a:hover{
+            color: red;
+        }
+
+        button{
+            padding: 10px 20px;
+            background-color: #16a34a;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        button:hover{
+            background-color: #14532d;
+        }
+
+        footer{
+            background-color: #16a34a;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Healthy Food and Nutrition</h1>
+</header>
+
+<div class="content">
+
+    <!-- HTML -->
+    <h2>Why Healthy Food?</h2>
+    <p>
+        Healthy food gives energy, improves immunity, and keeps our body strong.
+        Eating fruits, vegetables, and balanced meals helps us live a better life.
+        Good nutrition also supports mental health and fitness.
+    </p>
+
+    <h2>Example of Healthy Food</h2>
+    <img src="https://via.placeholder.com/350" alt="Healthy Food">
+
+    <h2>More Information</h2>
+    <p>
+        Learn more about nutrition on 
+        <a href="https://www.who.int" target="_blank">
+            WHO Website
+        </a>.
+    </p>
+
+    <h2>Click Interaction</h2>
+    <button onclick="healthTip()">Click for Health Tip</button>
+
+</div>
+
+<footer>
+    <p>Created by yaswanth | Task-1 Website</p>
+</footer>
+
+<!-- JavaScript -->
+<script>
+    function healthTip(){
+        alert("Drink enough water and eat fresh fruits daily! 🥗");
+    }
+</script>
+
+</body>
+</html>
